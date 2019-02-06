@@ -1,5 +1,7 @@
 # Inventory of current ships included in the game
 
+This wiki page is liable to become out of date.  The authoritative data is contained in [ship_types.txt](https://github.com/smcameron/space-nerds-in-space/blob/master/share/snis/ship_types.txt)
+
 | SHIP        | model-file                          | exhaustportsfile                 | toughness  | max-speed | warpchance  | crew-size | cargo-bays  | lasers  | torpedoes | missiles  | scaling | orientation |
 |-------------|-------------------------------------|----------------------------------|------------|------     |----         |-----      |---          |---      |---        |---        |-----    |------------ |
 | CRUISER     | cruiser.stl                         | -                                | 0.5        | 1000      | 50          | 15        | 3           | 1       | 0         | 1         | 1.0     |             |
