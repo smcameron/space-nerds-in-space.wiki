@@ -37,3 +37,21 @@ Special ships:
 * MINER is the mining bot
 
 All ships with a .stl model are not textured
+
+Models needing replacement: battlestar, cruiser, destroyer, freighter, spaceship2, spaceship, swordfish
+
+Models we could use:
+* https://v-ktor.itch.io/space-ships
+  * carrier01: middle-size ship
+  * cruiser01: Combat ship
+  * frigate01: small-size ship
+  * destroyer01: not sure
+  * gunboat01: not sure
+  * carrier03: big crew ship (battlestar?)
+  * cruiser03: transport ship maybe?
+  * frigate03: small transport ship, seems unarmed
+  * corvette03: not convincing, some kind of escape pod maybe
+  * destroyer03: gunship (looks good)
+* pioneer models
+  * https://pioneerwiki.com/wiki/Malabar -> convincing transport ship
+  * https://pioneerwiki.com/wiki/Kanara_Interceptor -> Gun ship. Supposed to be a small ship (they say 1 to 2 people in crew). Maybe the vanquisher?
