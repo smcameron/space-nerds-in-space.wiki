@@ -27,3 +27,13 @@ This wiki page is liable to become out of date.  The authoritative data is conta
 | ENFORCER    | enforcer/enforcer.obj               | ../enforcer.scad_params.h        | 0.98       | 2700      | 50          | 5         | 1           | 1       | 1         | 1         | 1.0     |             |
 | ESCAPEPOD   | escapepod.stl                       | -                                | 0.1        | 200       | 0           | 3         | 0           | 0       | 0         | 0         | 1.0     |             |
 | MANTIS      | mantis.stl                          | -                                | 0.9        | 1600      | 50          | 30        | 5           | 1       | 1         | 1         | 1.0     |             |
+
+Special ships:
+* MANTIS is the tow ship for starbases
+* WOMBAT is the ship controlled by players
+* ESCAPEPOD is, well, an escape pod
+* SCIENCE and RESEARCH are unarmed
+* TRANSPORT is lightly armed and is for transport of lots of people
+* MINER is the mining bot
+
+All ships with a .stl model are not textured
