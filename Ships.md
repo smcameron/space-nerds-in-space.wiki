@@ -55,3 +55,8 @@ Models we could use:
 * pioneer models
   * https://pioneerwiki.com/wiki/Malabar -> convincing transport ship
   * https://pioneerwiki.com/wiki/Kanara_Interceptor -> Gun ship. Supposed to be a small ship (they say 1 to 2 people in crew). Maybe the vanquisher?
+
+Models needing textures:
+* mantis - quite specific so no chance to find a replacement
+* escapepod - I guess
+* miner
